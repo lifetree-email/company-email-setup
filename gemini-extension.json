@@ -1,6 +1,6 @@
 {
   "name": "company-email-setup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check any domain's email setup (MX, SPF, DKIM, DMARC) and get a fix list with the exact records to add. Then, if you want, put email on your own domain with Lifetree Email.",
   "mcpServers": {
     "lifetree-email": {
