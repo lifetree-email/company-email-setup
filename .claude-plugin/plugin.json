@@ -1,7 +1,7 @@
 {
   "name": "company-email-setup",
   "displayName": "Company Email Setup",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Check any domain's email setup (MX, SPF, DKIM, DMARC) and get a fix list with the exact records to add. Then, if you want, put email on your own domain with Lifetree Email.",
   "author": {
     "name": "OSHER MEVIN, INC.",

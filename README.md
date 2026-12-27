@@ -40,8 +40,8 @@ You choose what it may use when you sign in: which domains and mailboxes, and wh
 
 | | |
 |---|---|
-| **Send** | From your own domain on Lifetree, an email your assistant sends really goes out. The skill shows it to you and waits for your yes each time. From a mailbox you connected from elsewhere, and for every reply, nothing leaves until you approve it on Lifetree's page |
-| **Read** | The mail in your Lifetree mailboxes and in mailboxes you connected: a brief of what is new, lists, search and the full text. The messages you sent and their delivery. Your domains and whether they are ready. Your plan, credits and sending counts |
+| **Send** | From an address on your own domain, an email your assistant sends really goes out. The skill shows it to you and waits for your yes each time. From an address that is a mailbox at Lifetree, and for every reply, nothing leaves until you approve it on Lifetree's page |
+| **Read** | The mail in your Lifetree mailboxes: a brief of what is new, lists, search and the full text. The messages you sent and their delivery. Your domains and whether they are ready. Your plan, credits and sending counts |
 | **Change** | Add a domain, choose where its mail arrives (once), add addresses, and mark an email as handled, which leaves it out of the next brief |
 | **Pay** | Nothing. No tool buys a plan or credits. Sending uses the credits you have |
 | **Delete** | Nothing |
@@ -52,7 +52,8 @@ You choose what it may use when you sign in: which domains and mailboxes, and wh
 - **Your account:** your email address and account name, the devices you are signed in on with their approximate place, which AI tools you connected and what you allowed them.
 - **Mail you send:** the text and attachments are deleted 24 hours after sending, unless you choose otherwise (0 to 7 days). The record of each message is kept for 7 years, and after 60 days it holds recipients only as a code and a domain name.
 - **Mail you receive at Lifetree:** kept until you ask for it to be deleted or close your account.
-- **A mailbox you connect:** its password, sealed, until you remove it. Its mail stays where it is. A draft from it waits up to an hour for your approval and is then deleted.
+- **An email that waits for your approval:** up to an hour, then it is deleted.
+- **No mailbox at another mail service:** Lifetree doesn't connect to one and doesn't ask for its password.
 - **Your domains:** their names, DNS status, and counts from DMARC reports.
 - **Technical logs:** the address of each request, browser details and IP address, for up to 7 days. They never hold the content of mail.
 - **Who else handles it:** Cloudflare runs the servers, the mail and the DNS. Google, only if you choose to sign in with it. Mail you send goes to the mail servers of the people you write to.

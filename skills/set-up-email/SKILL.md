@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs the Lifetree Email MCP server (https://api.lifetree.email/mcp) and a Lifetree Email account. The trial is free.
 metadata:
   author: lifetree.email
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Set up email
