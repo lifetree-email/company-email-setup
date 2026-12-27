@@ -58,8 +58,8 @@ You choose what it may use when you sign in: which domains and mailboxes, and wh
 
 | | |
 |---|---|
-| **Send** | From your own domain on Lifetree, an email your assistant sends really goes out. From a mailbox you connected from elsewhere, and for every reply, nothing leaves until you approve it on Lifetree's page |
-| **Read** | The mail in your Lifetree mailboxes and in mailboxes you connected: a brief of what is new, lists, search and the full text. Sent messages and their delivery. Your plan and credits |
+| **Send** | From an address on your own domain, an email your assistant sends really goes out. From an address that is a mailbox at Lifetree, and for every reply, nothing leaves until you approve it on Lifetree's page |
+| **Read** | The mail in your Lifetree mailboxes: a brief of what is new, lists, search and the full text. Sent messages and their delivery. Your plan and credits |
 | **Change** | Add a domain, choose where its mail arrives (once), add addresses, and mark an email as handled |
 | **Pay** | Nothing. No tool buys a plan or credits. Sending uses the credits you have |
 | **Delete** | Nothing |
@@ -69,7 +69,7 @@ You choose what it may use when you sign in: which domains and mailboxes, and wh
 - **From your assistant:** only what it sends to Lifetree's tools, not your conversation.
 - **Mail you send:** the text and attachments are deleted 24 hours after sending, unless you choose otherwise (0 to 7 days). The record of each message is kept for 7 years, and after 60 days it holds recipients only as a code and a domain name.
 - **Mail you receive at Lifetree:** kept until you ask for it to be deleted or close your account.
-- **A mailbox you connect:** its password, sealed, until you remove it. Its mail stays where it is.
+- **No mailbox at another mail service:** Lifetree doesn't connect to one and doesn't ask for its password.
 - Lifetree doesn't sell data, use mail for advertising, or train models on it.
 
 Read before using it: [privacy policy](https://lifetree.email/legal/privacy), [terms](https://lifetree.email/legal/terms), [acceptable use](https://lifetree.email/legal/aup).
