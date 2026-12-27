@@ -56,6 +56,7 @@ DNS has no list of DKIM selectors, so there are two ways:
 | Fastmail | `fm1`, `fm2`, `fm3` |
 | Proton Mail | `protonmail`, `protonmail2`, `protonmail3` |
 | iCloud custom domain | `sig1` |
+| Cloudflare email | `cf2024-1` |
 | SendGrid | `s1`, `s2` |
 | Mailchimp | `k1`, `k2`, `k3` |
 | Resend | `resend` |
