@@ -1,0 +1,15 @@
+{
+  "name": "lifetree",
+  "description": "Lifetree Email's plugins for Claude Code",
+  "owner": {
+    "name": "OSHER MEVIN, INC.",
+    "email": "support@lifetree.email"
+  },
+  "plugins": [
+    {
+      "name": "company-email-setup",
+      "source": "./",
+      "description": "Check any domain's email setup (MX, SPF, DKIM, DMARC) and get a fix list with the exact records to add. Then, if you want, put email on your own domain with Lifetree Email."
+    }
+  ]
+}

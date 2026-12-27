@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "company-email-setup",
+  "version": "1.0.0",
+  "description": "Check any domain's email setup (MX, SPF, DKIM, DMARC) and get a fix list with the exact records to add. Then, if you want, put email on your own domain with Lifetree Email.",
+  "author": {
+    "name": "OSHER MEVIN, INC.",
+    "email": "support@lifetree.email",
+    "url": "https://lifetree.email"
+  },
+  "homepage": "https://lifetree.email/",
+  "repository": "https://github.com/lifetree-email/company-email-setup",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "email deliverability",
+    "spf",
+    "dkim",
+    "dmarc",
+    "mx",
+    "dns",
+    "custom domain email",
+    "lifetree"
+  ]
+}

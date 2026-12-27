@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lifetree-email": {
+      "type": "http",
+      "url": "https://api.lifetree.email/mcp"
+    }
+  }
+}
