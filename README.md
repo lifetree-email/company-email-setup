@@ -1,6 +1,8 @@
-# company-email-setup
+# Company Email Setup: find out why your email goes to spam, and what to change
 
-Find out why a domain's email lands in spam, and what to change. Two skills for your AI assistant:
+Company Email Setup is a free skill pack for Claude, Codex, Gemini CLI, Cursor and other AI assistants. Give it a domain and it reads the public email records (MX, SPF, DKIM and DMARC), says in plain words what works and what doesn't, and writes the record to add for each problem. That check needs no account. A second skill puts email on a domain you own, with Lifetree Email.
+
+![Animated example: a domain's email records checked in a chat, with a fix list](assets/demo.gif)
 
 | Skill | What it does | Needs |
 |---|---|---|
@@ -38,6 +40,15 @@ gemini extensions install https://github.com/lifetree-email/company-email-setup
 **Claude on the web, desktop or phone:** add a custom connector named Lifetree Email at `https://api.lifetree.email/mcp`, then ask for email on your domain.
 
 The plugin installs add the Lifetree Email connector for you. You sign in to it on Lifetree's own page. email-check works without it.
+
+## Why do my company's emails go to spam?
+
+One cause anyone can check is the domain's own records: they may not prove that the mail is yours. email-check looks for these:
+
+- **SPF** lists who may send for the domain. It fails for all mail when there are two SPF records or more than 10 lookups, and mail from a service that isn't in it can fail too.
+- **DKIM** signs each message. A signature for another domain, such as your newsletter tool's own, doesn't count for yours.
+- **DMARC** says what to do with mail that fails. Without it, Gmail, Yahoo and Outlook.com turn away or junk large senders.
+- **The From line** ties them together: SPF or DKIM has to pass for the domain people see there. Passing for another domain is why everything can look green and mail still fails.
 
 ## What email-check looks at
 
